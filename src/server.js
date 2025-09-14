@@ -44,10 +44,10 @@ app.use('*', (req, res) => {
 // 🚀 Export for Vercel
 module.exports = app;
 
-// 🚀 Only listen if running locally
-if (require.main === module) {
-  const PORT = process.env.PORT || 4000;
-  app.listen(PORT, () => {
-    console.log(`Server running on http://localhost:${PORT}`);
-  });
-}
+// // 🚀 Only listen if running locally
+// if (require.main === module) {
+//   const PORT = 4000;
+//   app.listen(PORT, () => {
+//     console.log(`Server running on http://localhost:${PORT}`);
+//   });
+// }
