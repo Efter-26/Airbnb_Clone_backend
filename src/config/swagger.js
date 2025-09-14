@@ -16,6 +16,10 @@ const options = {
       {
         url: 'http://localhost:4000',
         description: 'Development server'
+      },
+      {
+        url: 'https://airbnb-clone-backend-mauve.vercel.app',
+        description: 'Production server'
       }
     ],
     components: {
